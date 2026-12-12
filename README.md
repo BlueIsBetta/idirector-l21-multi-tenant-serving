@@ -50,3 +50,7 @@
 | test_serve.py | 3581 | `ffd98aa25dfc386d0d5d95b8a286949d55bd2ba2330e39084f29c3ebc6658af6` |
 
 Note: this README reproduces the delivered README text above and adds this proof section, so its size/hash differ from the delivered manifest row. The other five files are published exactly as delivered in the app's raw delivery — including the manifest/prose prefixes present in the delivered `serve.py`, `auth.py`, `quotas.py`, and `observability.py` — so they match the delivered manifest.
+
+## Cleanup note (clean1, 2026-12-12)
+
+Narration/manifest prefixes (and trailing fence/manifest markers) were removed only from `serve.py`, `auth.py`, `quotas.py`, `observability.py`, and `test_serve.py`. Code and this proof README were otherwise preserved. Cleaned files therefore differ from the delivered manifest hashes above.
