@@ -1,25 +1,3 @@
-quota_exceeded
-        if count >= self.rate_limit:
-            self.windows[tenant_id] = [start, count]
-            return False, "rate_limited"
-        self.windows[tenant_id] = [start, count + 1]
-        self.used[tenant_id] = self.used.get(tenant_id, 0) + 1
-        return True, "ok"
-
-    def usage(self, tenant_id):
-        return {"tenant": tenant_id, "used": self.used.get(tenant_id, 0),
-                "quota_limit": self.quota_limit, "rate_limit": self.rate_limit}
-===
-PROJECT: ladder-l21-multitenant
-LANGUAGE: python
-ENTRY_POINT: quotas:QuotaManager
-FILES:
-  quotas.py
-  api.py
-  auth.py
-  scheduler.py
-  audit.log
-===
 """Per-tenant quota (total) and rate limit (per window), exact counts."""
 
 
