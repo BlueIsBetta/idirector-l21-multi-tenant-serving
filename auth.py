@@ -1,12 +1,3 @@
-**PROJECT: ladder-l21-multi-tenant**  
-**LANGUAGE: python**  
-**ENTRYPOINT: auth.py**  
-
-**FILES:**  
-- auth.py  
-
----  
-
 """Tenant API-key auth: only SHA-256 hashes of keys are stored."""  
 import hashlib  
 import hmac  
