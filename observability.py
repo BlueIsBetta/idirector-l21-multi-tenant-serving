@@ -1,10 +1,3 @@
-**MANIFEST**
-Project: multi-tenant-serving-ladder-l21
-Language: Python
-Entry point: observability.py
-
-**File: observability.py**
-```python
 """Structured logs, metrics with p95 latency, hash-chained audit log."""
 import hashlib
 import json
@@ -69,5 +62,3 @@ class AuditLog:
                 return False
             prev = entry["hash"]
         return True
-```
-**END MANIFEST**
