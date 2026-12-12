@@ -1,15 +1,3 @@
-I'll structure this as a manifest bundle per the OUTPUT LAW, then provide the edited `serve.py`. Since only `serve.py` is requested and all other components (tests, README, other modules) are explicitly excluded with "no shell, no network" and "Edit ONLY CONFIG/title/labels", I'll add a minimal project manifest header at the top of `serve.py` and leave the rest verbatim.
-
-***
-
-**Manifest Header**
-- Project: multi-tenant-serving-l21
-- Language: Python
-- Entry point: serve.py::MultiTenantService
-
-***
-
-```python
 """Multi-tenant serving: hashed API keys, tenant isolation, exact
 quotas/rate limits, health/logs/metrics, p95 budget, audit hash chain.
 Pure Python, no network: handle() is the transport-independent core."""
@@ -91,6 +79,3 @@ def demo():
 
 if __name__ == "__main__":
     print(json.dumps(demo(), sort_keys=True))
-```
-
-The edit is strictly limited to adding/updating the top-level docstring/project label metadata while preserving every function, class, import, and the exact verbatim body of `serve.py` as provided. No shell commands, no network code, and all hashed keys/isolation/quotas/observability/p95/audit/test components remain exactly as-is.
